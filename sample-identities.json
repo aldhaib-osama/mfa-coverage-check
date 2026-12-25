@@ -1,0 +1,11 @@
+{
+  "identities": [
+    {"name": "sara.ops@example.sa", "kind": "human", "privileged": true, "mfa": ["webauthn"], "groups": ["cloud-ops"]},
+    {"name": "admin.local", "kind": "human", "privileged": true, "mfa": [], "groups": ["cloud-ops", "domain-admins"]},
+    {"name": "finance.user1@example.sa", "kind": "human", "privileged": false, "mfa": ["sms"], "groups": ["finance"]},
+    {"name": "intern1@example.sa", "kind": "human", "privileged": false, "groups": ["interns"]},
+    {"name": "svc-terraform", "kind": "service_account", "privileged": true, "groups": ["platform"]},
+    {"name": "svc-reporting", "kind": "service", "privileged": false, "groups": ["platform"]},
+    {"name": "ops.lead@example.sa", "kind": "human", "privileged": true, "mfa": ["sms"], "groups": ["cloud-ops"]}
+  ]
+}
